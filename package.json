@@ -1,0 +1,20 @@
+{
+  "name": "black-zone-site",
+  "version": "1.0.0",
+  "description": "Site oficial do jogo BLACK ZONE",
+  "scripts": {
+    "build": "node construir.mjs",
+    "ver": "node construir.mjs && npx --yes serve dist"
+  },
+  "devDependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@gltf-transform/cli": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "three": "^0.183.2"
+  },
+  "private": true,
+  "type": "module"
+}
