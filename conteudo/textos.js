@@ -19,6 +19,7 @@ export const universo = {
   ],
 };
 export const novidades = [
+  ['0.1.10', '22/12/2026', 'Chame os amigos', 'multiplayer', ['MULTIPLAYER LOCAL: jogue com quem está no mesmo Wi-Fi, sem internet e sem conta.', 'Três modos em rede: X1, X1 COM FILA (até 8 na sala) e 4x4 com bots nas vagas livres.', 'Mira assistida agora vai no peito. Quer cabeça? Puxe a mira para cima.', 'Assistindo a um aliado, você vê a vida, o colete e o dano dele em tempo real.']],
   ['0.1.9.1', '22/12/2026', 'Inimigo agora tem contorno', 'anime', ['Contorno vermelho nos inimigos e azul nos aliados: dá para saber em quem atirar num piscar de olhos.', 'Estilo visual ANIME, com cores vivas e luz em faixas. Prefere o clássico? Troque para NORMAL nas Configurações.', 'Arena mais limpa: menos entulho, caminhos livres.', 'Mira assistida bem mais forte, com controle de 0 a 100%.']],
   ['0.1.9', '22/12/2026', 'Rodadas, loja e o Depósito', 'barreira', ['4x4 POR RODADAS: compre, lute, sobreviva. Quem vence 4 rodadas primeiro leva.', 'Loja da partida com 5 armas, 3 níveis de colete e kit de cura.', 'Mapa novo: DEPÓSITO, uma arena fechada com três caminhos e centro elevado.', 'Caiu? Assista aos aliados até a rodada acabar.', 'Botões da tela com ícones novos.']],
   ['0.1.8', '22/12/2026', 'O sol se pôs (e ficou)', 'holograma', ['Céu de pôr do sol, chão com relevo, carros abandonados e ruínas.', 'Morte em holograma: o corpo vira luz dourada e se quebra em blocos.', 'Movimento bem mais rápido e solto.', 'Evento ZONA ROYALE: gire com moeda preta e leve a ASTRÉA.']],
@@ -34,14 +35,15 @@ export const novidades = [
 export const galeria = [
   ['trio', 'OPERADOR e ASTRÉA no Depósito', 0], ['deposito', 'O Depósito visto do alto', 0], ['inimigos', 'Contorno vermelho: esquadrão inimigo', 0], ['royale', 'Roleta da Zona Royale', 0],
   ['holograma', 'Queda em holograma', 0], ['flanco', 'Segurando o corredor de contêineres', 0], ['barreira', 'Fase de compra: a barreira dourada', 0], ['centro', 'A plataforma do centro', 0],
-  ['anime', 'Estilo ANIME em partida', 0], ['lobby', 'Lobby na Zona Vermelha', 0], ['loja', 'Loja da partida', 0], ['pordosol', '4x4 ao pôr do sol (v0.1.8)', 0],
+  ['anime', 'Estilo ANIME em partida', 0], ['multiplayer', 'Lobby com o Multiplayer Local (v0.1.10)', 0], ['loja', 'Loja da partida', 0], ['pordosol', '4x4 ao pôr do sol (v0.1.8)', 0],
   ['hud', 'Eliminação confirmada', 0], ['treino', 'Bosque de Treino', 0], ['vitoria', 'Fim de partida: vitória', 0], ['comboio', 'Carros abandonados', 0],
   ['espectador', 'Caiu? Assista ao aliado', 0], ['bosque', 'O campo de treino visto do alto', 0], ['lobby-astrea', 'ASTRÉA no lobby (v0.1.5)', 0], ['impacto', 'Abertura do jogo', 0],
 ];
 export const faq = [
   ['O jogo é grátis?', 'Sim. A versão de teste é gratuita.'],
   ['Funciona em iPhone?', 'Por enquanto, não. BLACK ZONE está sendo feito primeiro para Android.'],
-  ['Preciso de internet para jogar?', 'As partidas de teste são offline: o 4x4 é contra bots e o Treinamento é solo. Partida online ainda não existe.'],
+  ['Preciso de internet para jogar?', 'Só para baixar. O 4x4 contra bots e o Treinamento são offline, e o Multiplayer Local usa apenas o mesmo Wi-Fi. Partida pela internet ainda não existe.'],
+  ['Como jogo com meus amigos?', 'Todos no mesmo Wi-Fi: um toca em MULTIPLAYER LOCAL e CRIAR SALA, os outros em ENTRAR. Se a sala não aparecer, digite o IP mostrado na tela de quem criou.'],
   ['Cadê o Battle Royale?', 'É o grande objetivo do projeto e ainda está em produção. O mapa ZONA VERMELHA aparece no jogo como “em breve”.'],
   ['Como eu libero a ASTRÉA?', 'No evento ZONA ROYALE, girando a roleta com a moeda preta que você ganha jogando. Ela sai, no máximo, no 20º giro.'],
   ['Quando chegam GLITCH e RAVEN?', 'Os dois são os próximos heróis, ainda sem data. Acompanhe as Novidades.'],

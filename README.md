@@ -15,6 +15,11 @@ Abra **`site.config.js`** no GitHub, toque no lápis, cole os links entre as asp
 
 Os textos ficam em `conteudo/`: `herois.js` (heróis e histórias) e `textos.js` (universo, novidades, galeria, dúvidas e dicas do mapa).
 
+## Lançar uma versão nova do jogo
+
+1. Em **Releases → Draft a new release**, crie a tag (ex.: `v0.1.11`), anexe o arquivo com o nome **`BLACK_ZONE.apk`**, deixe **Latest** marcado e publique.
+2. Troque `versao` e `tamanhoApk` em `site.config.js`. O link não muda.
+
 ## Publicar pelo celular
 
 ### Opção A: GitHub Pages (grátis, repositório público)

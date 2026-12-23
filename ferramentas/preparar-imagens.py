@@ -18,8 +18,8 @@ def semfps(im, x):  # apaga o contador de FPS do servidor (não vale como medida
 GAL = [('trio','v0.1.9.1/bracos_astrea_bots_frente.png',0),('flanco','v0.1.9.1/bracos_astrea_bots_lado.png',0),
  ('inimigos','v0.1.9.1/bracos_inimigos.png',0),('anime','v0.1.9.1/estilo_anime.png',1),('centro','v0.1.9.1/mapa_centro.png',0),
  ('deposito','v0.1.9.1/mapa_fechado_perspectiva.png',0),('barreira','v0.1.9/fase_compra_barreira.png',1),('loja','v0.1.9/loja.png',1),
- ('hud','v0.1.9/hud_icones.png',1),('vitoria','v0.1.9/fim_partida.png',1),('espectador','v0.1.9/espectador.png',1),('holograma','v0.1.8/morte_holograma.jpg',0),
- ('lobby','v0.1.8/lobby_arma_equipada.jpg',0),('royale','v0.1.8/evento_zona_royale.jpg',0),('pordosol','v0.1.8/partida_4x4_por_do_sol.jpg',1),
+ ('hud','v0.1.9/hud_icones.png',1),('vitoria','v0.1.9/fim_partida.png',1),('espectador','v0.1.10/espectador_sem_botoes.png',1),('holograma','v0.1.8/morte_holograma.jpg',0),
+ ('multiplayer','v0.1.10/lobby_botao_multiplayer.png',0),('royale','v0.1.8/evento_zona_royale.jpg',0),('pordosol','v0.1.8/partida_4x4_por_do_sol.jpg',1),
  ('treino','v0.1.8/treino_ceu_coberturas.jpg',1),('bosque','v0.1.8/treino_cima.jpg',0),('comboio','v0.1.8/mapa_4x4_lado.jpg',0),
  ('lobby-astrea','v0.1.5/02_lobby_novo_astrea.jpg',0),('impacto','v0.1.7/intro_impacto.jpg',0)]
 def gal(g):

@@ -8,10 +8,12 @@ export default {
   url: 'https://silvx071.github.io/black-zone-site/',
 
   // LINK DO APK — ex.: 'https://SEU-USUARIO.itch.io/black-zone'
-  apk: '',
+  // Este endereço pega sempre a release mais nova ("Latest") do GitHub.
+  // Versão nova = nova release com o arquivo de MESMO NOME (BLACK_ZONE.apk) e trocar "versao" abaixo.
+  apk: 'https://github.com/Silvx071/black-zone-site/releases/latest/download/BLACK_ZONE.apk',
 
-  versao: '0.1.9.1',
-  tamanhoApk: '~100 MB',
+  versao: '0.1.10',
+  tamanhoApk: '171 MB',
 
   // REDES SOCIAIS — cole o endereço completo de cada perfil
   redes: {

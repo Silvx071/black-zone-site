@@ -14,7 +14,7 @@ A frase da RAVEN é a oficial. Habilidades e números vieram da ficha e do códi
 
 ## 2. Links a trocar (todos em `site.config.js`)
 
-- **APK:** está vazio. O botão da capa leva à página Baixar, que mostra "APK em breve". Preferi isso a inventar um endereço que poderia ser de outra pessoa.
+- **APK:** ligado em 23/12/2026 à release mais nova do GitHub (`BLACK_ZONE.apk`, versão 0.1.10, 171 MB).
 - **YouTube, Instagram, TikTok e Discord:** vazios, aparecem como "em breve".
 - **Endereço do site:** preparado para o GitHub Pages. Troque se usar outro serviço.
 
@@ -45,8 +45,8 @@ Tudo no Chromium deste servidor. **Nenhum celular de verdade foi usado.**
 ## 4. Decisões que o Diretor precisa conhecer
 
 - As habilidades do OPERADOR ainda não funcionam no jogo. O site marca "chega em breve ao jogo".
-- O 4x4 é contra bots e offline, e o site diz isso.
-- O jogo é exportado só para Android de 64 bits. A versão mínima do Android não está definida no projeto, por isso não aparece no site.
+- O 4x4 é contra bots ou com amigos no mesmo Wi-Fi. Não há partida pela internet, e o site diz isso.
+- "Android 7 ou superior" foi lido do próprio APK enviado (minSdk 24, 32 e 64 bits).
 - O contador de FPS foi apagado das capturas: ele media o servidor, não um celular.
 - GLITCH e RAVEN aparecem em silhueta. Passar o dedo revela a arte de referência do Diretor.
 - Os sons do ElevenLabs ficaram de fora, porque o plano grátis não permite uso comercial. Só há sons da Kenney.
@@ -60,6 +60,5 @@ Toque 5 vezes no emblema do rodapé, ou digite `zona` no teclado.
 ## 6. Próximos passos
 
 1. Aprovar ou corrigir as histórias.
-2. Colocar o link do APK e das redes.
-3. Publicar (passo a passo no `README.md`).
-4. Abrir no celular e testar o 3D e o cartão do WhatsApp.
+2. Colocar os links das redes.
+3. Abrir no celular e testar o 3D e o cartão do WhatsApp.
